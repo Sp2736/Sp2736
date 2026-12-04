@@ -1,5 +1,5 @@
 <!--QUOTE_START-->
-> **day** - Your side project is a small door to a bigger life; keep opening it.
+> **night** - The worst conversations are the ones we never have.
 <!--QUOTE_END-->
 ---
 
@@ -109,8 +109,8 @@ author of *[Before I Learned Goodbye](https://ebooks.bookleafpub.com/product-pag
 ## masteryOS + leetcode
 
 <!--MASTERY_START-->
-<p align="center"><img src="assets/masteryos.svg?v=1796370995" width="100%" /></p>
-<p align="center"><img src="assets/leetcode.svg?v=1796370995" width="100%" /></p>
+<p align="center"><img src="assets/masteryos.svg?v=1796417538" width="100%" /></p>
+<p align="center"><img src="assets/leetcode.svg?v=1796417538" width="100%" /></p>
 <!--MASTERY_END-->
 
 ---
@@ -122,6 +122,6 @@ author of *[Before I Learned Goodbye](https://ebooks.bookleafpub.com/product-pag
 </p>
 
 <!--STATS_START-->
-<p align="center"><img src="assets/stats.svg?v=1796370995" height="195" /> <img src="assets/langs.svg?v=1796370995" height="195" /></p>
-<p align="center"><img src="assets/activity.svg?v=1796370995" width="100%" /></p>
+<p align="center"><img src="assets/stats.svg?v=1796417538" height="195" /> <img src="assets/langs.svg?v=1796417538" height="195" /></p>
+<p align="center"><img src="assets/activity.svg?v=1796417538" width="100%" /></p>
 <!--STATS_END-->
