@@ -1,5 +1,5 @@
 <!--QUOTE_START-->
-> **night** - Look back at the year and notice the quiet wins.
+> **day** - Sharpen the axe for an hour and the tree falls faster.
 <!--QUOTE_END-->
 ---
 
@@ -109,8 +109,8 @@ author of *[Before I Learned Goodbye](https://ebooks.bookleafpub.com/product-pag
 ## masteryOS + leetcode
 
 <!--MASTERY_START-->
-<p align="center"><img src="assets/masteryos.svg?v=1796503581" width="100%" /></p>
-<p align="center"><img src="assets/leetcode.svg?v=1796503581" width="100%" /></p>
+<p align="center"><img src="assets/masteryos.svg?v=1796542511" width="100%" /></p>
+<p align="center"><img src="assets/leetcode.svg?v=1796542511" width="100%" /></p>
 <!--MASTERY_END-->
 
 ---
@@ -122,6 +122,6 @@ author of *[Before I Learned Goodbye](https://ebooks.bookleafpub.com/product-pag
 </p>
 
 <!--STATS_START-->
-<p align="center"><img src="assets/stats.svg?v=1796503581" height="195" /> <img src="assets/langs.svg?v=1796503581" height="195" /></p>
-<p align="center"><img src="assets/activity.svg?v=1796503581" width="100%" /></p>
+<p align="center"><img src="assets/stats.svg?v=1796542511" height="195" /> <img src="assets/langs.svg?v=1796542511" height="195" /></p>
+<p align="center"><img src="assets/activity.svg?v=1796542511" width="100%" /></p>
 <!--STATS_END-->
