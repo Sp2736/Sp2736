@@ -1,5 +1,5 @@
 <!--QUOTE_START-->
-> **night** - Keep a little wonder in your pocket for the late hours.
+> **day** - Every professional you admire was an amateur who did not quit.
 <!--QUOTE_END-->
 ---
 
@@ -109,8 +109,8 @@ author of *[Before I Learned Goodbye](https://ebooks.bookleafpub.com/product-pag
 ## masteryOS + leetcode
 
 <!--MASTERY_START-->
-<p align="center"><img src="assets/masteryos.svg?v=1796773235" width="100%" /></p>
-<p align="center"><img src="assets/leetcode.svg?v=1796773235" width="100%" /></p>
+<p align="center"><img src="assets/masteryos.svg?v=1796815472" width="100%" /></p>
+<p align="center"><img src="assets/leetcode.svg?v=1796815472" width="100%" /></p>
 <!--MASTERY_END-->
 
 ---
@@ -122,6 +122,6 @@ author of *[Before I Learned Goodbye](https://ebooks.bookleafpub.com/product-pag
 </p>
 
 <!--STATS_START-->
-<p align="center"><img src="assets/stats.svg?v=1796773235" height="195" /> <img src="assets/langs.svg?v=1796773235" height="195" /></p>
-<p align="center"><img src="assets/activity.svg?v=1796773235" width="100%" /></p>
+<p align="center"><img src="assets/stats.svg?v=1796815472" height="195" /> <img src="assets/langs.svg?v=1796815472" height="195" /></p>
+<p align="center"><img src="assets/activity.svg?v=1796815472" width="100%" /></p>
 <!--STATS_END-->
