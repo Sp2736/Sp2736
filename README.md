@@ -1,5 +1,5 @@
 <!--QUOTE_START-->
-> **night** - The most honest hour of the day is the one just before sleep.
+> **day** - Do not negotiate with the alarm; negotiate with the goal.
 <!--QUOTE_END-->
 ---
 
@@ -109,8 +109,8 @@ author of *[Before I Learned Goodbye](https://ebooks.bookleafpub.com/product-pag
 ## masteryOS + leetcode
 
 <!--MASTERY_START-->
-<p align="center"><img src="assets/masteryos.svg?v=1797363896" width="100%" /></p>
-<p align="center"><img src="assets/leetcode.svg?v=1797363896" width="100%" /></p>
+<p align="center"><img src="assets/masteryos.svg?v=1797400929" width="100%" /></p>
+<p align="center"><img src="assets/leetcode.svg?v=1797400929" width="100%" /></p>
 <!--MASTERY_END-->
 
 ---
@@ -122,6 +122,6 @@ author of *[Before I Learned Goodbye](https://ebooks.bookleafpub.com/product-pag
 </p>
 
 <!--STATS_START-->
-<p align="center"><img src="assets/stats.svg?v=1797363896" height="195" /> <img src="assets/langs.svg?v=1797363896" height="195" /></p>
-<p align="center"><img src="assets/activity.svg?v=1797363896" width="100%" /></p>
+<p align="center"><img src="assets/stats.svg?v=1797400929" height="195" /> <img src="assets/langs.svg?v=1797400929" height="195" /></p>
+<p align="center"><img src="assets/activity.svg?v=1797400929" width="100%" /></p>
 <!--STATS_END-->
