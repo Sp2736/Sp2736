@@ -1,5 +1,5 @@
 <!--QUOTE_START-->
-> **night** - Nobody who built anything lasting avoided mistakes; they avoided giving up.
+> **night** - What you appreciate, appreciates.
 <!--QUOTE_END-->
 ---
 
@@ -109,8 +109,8 @@ author of *[Before I Learned Goodbye](https://ebooks.bookleafpub.com/product-pag
 ## masteryOS + leetcode
 
 <!--MASTERY_START-->
-<p align="center"><img src="assets/masteryos.svg?v=1797616025" width="100%" /></p>
-<p align="center"><img src="assets/leetcode.svg?v=1797616025" width="100%" /></p>
+<p align="center"><img src="assets/masteryos.svg?v=1797631188" width="100%" /></p>
+<p align="center"><img src="assets/leetcode.svg?v=1797631188" width="100%" /></p>
 <!--MASTERY_END-->
 
 ---
@@ -122,6 +122,6 @@ author of *[Before I Learned Goodbye](https://ebooks.bookleafpub.com/product-pag
 </p>
 
 <!--STATS_START-->
-<p align="center"><img src="assets/stats.svg?v=1797616025" height="195" /> <img src="assets/langs.svg?v=1797616025" height="195" /></p>
-<p align="center"><img src="assets/activity.svg?v=1797616025" width="100%" /></p>
+<p align="center"><img src="assets/stats.svg?v=1797631188" height="195" /> <img src="assets/langs.svg?v=1797631188" height="195" /></p>
+<p align="center"><img src="assets/activity.svg?v=1797631188" width="100%" /></p>
 <!--STATS_END-->
