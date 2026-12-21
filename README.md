@@ -1,5 +1,5 @@
 <!--QUOTE_START-->
-> **night** - Write three lines about today; the habit will teach you more than any book.
+> **day** - Rehearse success in your head and then go collect evidence.
 <!--QUOTE_END-->
 ---
 
@@ -109,8 +109,8 @@ author of *[Before I Learned Goodbye](https://ebooks.bookleafpub.com/product-pag
 ## masteryOS + leetcode
 
 <!--MASTERY_START-->
-<p align="center"><img src="assets/masteryos.svg?v=1797802664" width="100%" /></p>
-<p align="center"><img src="assets/leetcode.svg?v=1797802664" width="100%" /></p>
+<p align="center"><img src="assets/masteryos.svg?v=1797831702" width="100%" /></p>
+<p align="center"><img src="assets/leetcode.svg?v=1797831702" width="100%" /></p>
 <!--MASTERY_END-->
 
 ---
@@ -122,6 +122,6 @@ author of *[Before I Learned Goodbye](https://ebooks.bookleafpub.com/product-pag
 </p>
 
 <!--STATS_START-->
-<p align="center"><img src="assets/stats.svg?v=1797802664" height="195" /> <img src="assets/langs.svg?v=1797802664" height="195" /></p>
-<p align="center"><img src="assets/activity.svg?v=1797802664" width="100%" /></p>
+<p align="center"><img src="assets/stats.svg?v=1797831702" height="195" /> <img src="assets/langs.svg?v=1797831702" height="195" /></p>
+<p align="center"><img src="assets/activity.svg?v=1797831702" width="100%" /></p>
 <!--STATS_END-->
