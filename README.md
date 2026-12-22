@@ -1,5 +1,5 @@
 <!--QUOTE_START-->
-> **day** - Pursue progress with the patience of a gardener.
+> **night** - Dreams are rehearsals for the courage you need by day.
 <!--QUOTE_END-->
 ---
 
@@ -109,8 +109,8 @@ author of *[Before I Learned Goodbye](https://ebooks.bookleafpub.com/product-pag
 ## masteryOS + leetcode
 
 <!--MASTERY_START-->
-<p align="center"><img src="assets/masteryos.svg?v=1797922537" width="100%" /></p>
-<p align="center"><img src="assets/leetcode.svg?v=1797922537" width="100%" /></p>
+<p align="center"><img src="assets/masteryos.svg?v=1797948114" width="100%" /></p>
+<p align="center"><img src="assets/leetcode.svg?v=1797948114" width="100%" /></p>
 <!--MASTERY_END-->
 
 ---
@@ -122,6 +122,6 @@ author of *[Before I Learned Goodbye](https://ebooks.bookleafpub.com/product-pag
 </p>
 
 <!--STATS_START-->
-<p align="center"><img src="assets/stats.svg?v=1797922537" height="195" /> <img src="assets/langs.svg?v=1797922537" height="195" /></p>
-<p align="center"><img src="assets/activity.svg?v=1797922537" width="100%" /></p>
+<p align="center"><img src="assets/stats.svg?v=1797948114" height="195" /> <img src="assets/langs.svg?v=1797948114" height="195" /></p>
+<p align="center"><img src="assets/activity.svg?v=1797948114" width="100%" /></p>
 <!--STATS_END-->
