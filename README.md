@@ -1,5 +1,5 @@
 <!--QUOTE_START-->
-> **night** - The things that go wrong teach more than the things that go right.
+> **night** - Tomorrow is an unspoiled chance; do not weigh it with yesterday.
 <!--QUOTE_END-->
 ---
 
@@ -109,8 +109,8 @@ author of *[Before I Learned Goodbye](https://ebooks.bookleafpub.com/product-pag
 ## masteryOS + leetcode
 
 <!--MASTERY_START-->
-<p align="center"><img src="assets/masteryos.svg?v=1798206524" width="100%" /></p>
-<p align="center"><img src="assets/leetcode.svg?v=1798206524" width="100%" /></p>
+<p align="center"><img src="assets/masteryos.svg?v=1798224844" width="100%" /></p>
+<p align="center"><img src="assets/leetcode.svg?v=1798224844" width="100%" /></p>
 <!--MASTERY_END-->
 
 ---
@@ -122,6 +122,6 @@ author of *[Before I Learned Goodbye](https://ebooks.bookleafpub.com/product-pag
 </p>
 
 <!--STATS_START-->
-<p align="center"><img src="assets/stats.svg?v=1798206524" height="195" /> <img src="assets/langs.svg?v=1798206524" height="195" /></p>
-<p align="center"><img src="assets/activity.svg?v=1798206524" width="100%" /></p>
+<p align="center"><img src="assets/stats.svg?v=1798224844" height="195" /> <img src="assets/langs.svg?v=1798224844" height="195" /></p>
+<p align="center"><img src="assets/activity.svg?v=1798224844" width="100%" /></p>
 <!--STATS_END-->
